@@ -212,7 +212,7 @@ id	english	japanese
 1421	Berserkers are swordsmen from the remote areas of the Empire. Their wildness tends to get them into trouble. They're extremely hardy, and their sword skill is unmatched.	狂戦士は、帝国の辺境出身の剣士です。荒々しい性格のせいで、よくトラブルに巻き込まれます。極めて頑丈で、剣の腕前は並ぶ者がいません。
 1422	A Priest is a follower of a faith approved of by the Empire. They have excellent healing and protective skills.	司祭は、帝国に認められた信仰に仕える者です。治癒と防護の技に優れています。
 1423	Sorcerers are practitioners of the wizardly arts. Their spells are powerful, both in offense and defense. Alas, because of their dangerous research and eccentricities, they tend to get into trouble.	妖術師は、魔術の技を修めた者です。その呪文は攻撃にも防御にも強力です。しかし危険な研究や奇行のせいで、しばしば面倒を起こします。
-1424	Rogues are nimble, good with swords and bows, and able to handle locks and traps. They also tend to walk off with things they don't own.	ならず者は身軽で、剣と弓が得意です。鍵や罠の扱いにも長けています。また、持ち主のわからない物を持ち去りがちです。
+1424	Rogues are nimble, good with swords and bows, and able to handle locks and traps. They also tend to walk off with things they don't own.	ならず者は身軽で、剣と弓が得意です。鍵や罠の扱いにも長けています。また、他人の物を勝手に持ち去りがちです。
 1425	Archers are trained members of the Empire army, highly skilled with missile weapons. They're also competent with blades.	射手は、帝国軍で訓練を受けた兵士です。飛び道具の扱いに非常に長けており、刃物の扱いにも通じています。
 1426	Scouts for the army of the Empire have to be good at everything if they want to survive, though they don't have the freedom to excel at any one skill. A scout tends to have some skill with weapons, traps, and lore.	帝国軍の斥候は、生き延びるために何でもそつなくこなせなければなりません。ただし、一つの技能を極める自由はありません。武器や罠、知識に多少の心得がある者が多いです。
 1427	Hedge Wizards live in the remote villages of the Empire, where they help the locals with their magical skills. This sort of character is good at magic and has a little bit of training in priestly healing spells.	田舎魔術師は、帝国の辺境の村に住み、魔法の技で村人を助けます。魔術に長けており、司祭の治癒呪文も少し習っています。
@@ -227,7 +227,7 @@ id	english	japanese
 1514	Calibrated Calipers	校正されたノギス
 1515	Sensing Stone	感応の石
 1516	Dull Passage Bracelet	くすんだ通行の腕輪
-1517	Onyx Passage Bracelet	オニキスの通路の腕輪
+1517	Onyx Passage Bracelet	オニキスの通行の腕輪
 1518	Opal Passage Bracelet	オパールの通行の腕輪
 1519	Drake Skin	ドレイクの皮
 1520	Anama Prayer Scrolls	アナマの祈りの巻物
@@ -300,7 +300,7 @@ id	english	japanese
 1643	Lark asked you to recover this grisly trophy. Hopefully, she can do something useful with it.	ラークに頼まれ、この無残な戦利品を回収した。何かうまく役立ててくれるといいのだが。
 1644	Lark asked you to recover this grisly trophy. Hopefully, she can do something useful with it.	ラークに頼まれ、この無残な戦利品を回収した。何かうまく役立ててくれるといいのだが。
 1645	You found this nondescript key in the tunnels under Blackchasm Outpost. It probably unlocks some of the storerooms in the fortress.	黒の大裂け目の前哨地の地下トンネルで、目立たない鍵を見つけた。砦の倉庫のいくつかを開けるものだろう。
-1646	You got this rusty iron key from Dirty Dan. It probably opens the way to his hideout.	汚れ者のダンから、錆びた鉄の鍵を受け取った。おそらく彼の隠れ家への道を開くものだろう。
+1646	You got this rusty iron key from Dirty Dan. It probably opens the way to his hideout.	ダーティ・ダンから、錆びた鉄の鍵を受け取った。おそらく彼の隠れ家への道を開くものだろう。
 1647	This key is made from coalesced shadows. It is cool and damp to the touch, and you can only see it in bright light.	この鍵は凝り固まった影でできている。触れると冷たく湿っていて、明るい光の下でしか見えない。
 1648	You took this key off of Gladwell's belt after you killed him.	グラッドウェルを倒した後、彼のベルトからこの鍵を外して手に入れた。
 1649	This key can be used to reach the drake imprisoned under Harkin's Landing.	この鍵で、ハーキンの船着き場の下に幽閉されたドレイクのもとへ行ける。
@@ -568,7 +568,7 @@ id	english	japanese
 2260	Invulnerable - Blocks most damage taken.	無敵――受けるダメージのほとんどを防ぎます。
 2261	Frozen - Prevents the character from taking any sort of action until the effect fades.	凍結――効果が消えるまで、キャラクターはどんな行動もとれません。
 2266	  Magical Effects 3	  魔法の効果3
-2267	Spineshield - Causes an enemy to take damage when striking a blow in melee combat.	棘の盾――近接戦闘で攻撃を受けた敵が、ダメージを負います。
+2267	Spineshield - Causes an enemy to take damage when striking a blow in melee combat.	棘の盾――近接戦闘で殴りかかってきた敵が、ダメージを負います。
 2268	Regenerate - Restores a small amount of health every round.	再生――毎ラウンド、体力を少し回復します。
 2269	Divine Rage - Dramatically increases speed and strength in combat.	神の怒り――戦闘中、速さと力が大きく増します。
 2270	Lightning - A field of lightning that causes a large amount of damage each round.	雷――毎ラウンド大きなダメージを与える雷の領域です。
@@ -926,7 +926,7 @@ id	english	japanese
 4810	Giant Diplomacy.	巨人との外交
 4811	The Giant Queen.	巨人の女王
 4812	Slay General Redmark.	レッドマーク将軍を討つ
-4830	Dirty Dan.	汚れ者のダン
+4830	Dirty Dan.	ダーティ・ダン
 4831	Dirty Desiree.	ダーティ・デジレ
 4832	Intisar's Cauldron.	インティサルの大釜
 4833	The Anama Letter.	アナマの手紙
@@ -957,7 +957,7 @@ id	english	japanese
 4858	South Tower Sentinel.	南の塔の番人
 4859	West Tower Sentinels.	西の塔の番人たち
 4860	The East Tower.	東の塔
-4861	Goodman Tati.	グッドマン・タティ
+4861	Goodman Tati.	主人タティ
 4862	First Test: Stealth.	第一の試練: 隠密
 4863	Second Test: Endurance.	第二の試練: 持久力
 4864	The Chitrachs.	チトラッチたち
@@ -1061,8 +1061,8 @@ id	english	japanese
 5110	Mayor Korose of Highground gave you a mission. You are to go to the giant spire in the middle of the Azure Gallery and make an offer to Queen Ghagkhhh. The people of Highground will pay well if she sends her giants to attack Muck.	ハイグラウンドのコロース町長が、あなたたちに任務を与えた。紺碧の回廊の中央にある巨人の尖塔へ行き、ガグクッハ女王に取引を持ちかけろ。女王が巨人たちにマックを襲わせれば、ハイグラウンドの人々は多額の報酬を払うという。
 5111	Sergeant Bina of Muck gave you a mission without the permission of her superior. Queen Ghagkhhh of the giant spire is a constant and dire threat to Muck. She must be slain.	マックのビナ軍曹は、上官の許可なくあなたたちに任務を与えた。巨人の尖塔のガグクッハ女王は、マックにとって絶え間ない深刻な脅威だ。女王は討たれなければならない。
 5112	Dorikas told you to slay General Redmark. The general is currently in the western wing of Blackchasm Outpost. Dorikas can give you a key which will enable you to reach him.	ドリカスは、レッドマーク将軍を討てとあなたたちに告げた。将軍は現在、黒の大裂け目の前哨地の西棟にいる。ドリカスは、将軍のもとへ行ける鍵を渡せるという。
-5130	There is a thug named Dirty Dan threatening and robbing travelers on the road to New Harston. Get him to stop. Doing this without killing him would be preferred. Avernites get nervous about hostile soldiers from the Empire under any circumstances.	新ハーストンへの道で、旅人を脅して金を奪っているごろつき、汚れ者のダンがいる。やめさせろ。殺さずに済ませるのが望ましい。アヴァーナム人は、帝国の敵対兵士をどんな場合でも恐れる。
-5131	Now that Dirty Dan is gone, you should also get rid of his sister, Dirty Desiree. Her hideout is west of the huge chasm near the outpost. You will have to find a way across.	汚れ者のダンがいなくなったら、その妹のダーティ・デジレも始末すべきだ。彼女の隠れ家は、前哨地近くの巨大な大裂け目の西にある。対岸へ渡る方法を見つけなければならない。
+5130	There is a thug named Dirty Dan threatening and robbing travelers on the road to New Harston. Get him to stop. Doing this without killing him would be preferred. Avernites get nervous about hostile soldiers from the Empire under any circumstances.	新ハーストンへの道で、旅人を脅して金を奪っているごろつき、ダーティ・ダンがいる。やめさせろ。殺さずに済ませるのが望ましい。アヴァーナム人は、帝国の敵対兵士をどんな場合でも恐れる。
+5131	Now that Dirty Dan is gone, you should also get rid of his sister, Dirty Desiree. Her hideout is west of the huge chasm near the outpost. You will have to find a way across.	ダーティ・ダンがいなくなったら、その妹のダーティ・デジレも始末すべきだ。彼女の隠れ家は、前哨地近くの巨大な大裂け目の西にある。対岸へ渡る方法を見つけなければならない。
 5132	Incantatrix Intisar has a failed experiment downstairs, and she would like for you to clean it up. Find the cauldron in the basement, open it, and deal with what you find inside.	詠唱師インティサルは地下で失敗した実験を行っており、その後始末を望んでいる。地下室で大釜を見つけて開け、中にあるものを始末しろ。
 5133	Minister Pilhofer of New Harston gave you a letter. If you ever find yourself in the Anama Haven and meet someone named Seeker Micklebur, give him the letter.	新ハーストンのピルホファー大臣が、あなたたちに手紙を渡した。もしアナマの避難所にいて探求者ミックルバーに会ったら、その手紙を彼に渡せ。
 5134	You met an Empire immigrant named Goodman Wulf in New Harston. He wants to claim some land to the east, but he can't do it until the Rat Lord is killed. He has a minor reward for you if you help him.	新ハーストンで、帝国からの移民である主人ウルフに会った。彼は東の土地の権利を主張したいが、ネズミの君主を倒すまでは、それができない。手伝えば、彼はささやかな報酬を払う。
@@ -1092,10 +1092,10 @@ id	english	japanese
 5158	Tiacoura is a wizard in Solberg's Tower. She asked for your help evaluating a new variety of sentinel, which is currently in the south tower.	ティアクラはソルバーグの塔にいる魔術師だ。彼女は、今南の塔にいる新種の番人を評価するため、あなたたちの助けを求めた。
 5159	Tiacoura is a wizard in Solberg's Tower. She asked for your help evaluating a new blessing spell, which she will cast upon you before you fight some sentinels in the west tower.	ティアクラはソルバーグの塔にいる魔術師だ。彼女は新しい祝福の呪文の評価を手伝ってほしいと頼んだ。西の塔の番人と戦う前に、彼女はその呪文をあなたたちにかけるという。
 5160	You met the Avernite agent Dionicio in Solberg's Tower. Again, he asked you for your help. He wants to know what Solberg is hiding in the east tower, but he hasn't been able to find his way in.	ソルバーグの塔で、アヴァーナムの工作員ディオニシオに再び会った。彼はまた助けを求めてきた。ソルバーグが東の塔に何を隠しているのか知りたがっているが、中に入る方法を見つけられずにいる。
-5161	There is a nephil farmer named Goodman Tati hiding in Solberg's Tower. He told you how a rogue sentinel destroyed his home, though nobody believes him.	ソルバーグの塔に隠れている、ネフィルの農夫グッドマン・タティがいる。彼は、暴走した番人に家を壊されたと話したが、誰も信じていない。
+5161	There is a nephil farmer named Goodman Tati hiding in Solberg's Tower. He told you how a rogue sentinel destroyed his home, though nobody believes him.	ソルバーグの塔に隠れている、ネフィルの農夫、主人タティがいる。彼は、暴走した番人に家を壊されたと話したが、誰も信じていない。
 5162	The slith artisan Malachite, in Solberg's Tower, asked you to help evaluate the sentinels in the field. First, she wants to test their ability to spot intruders.	ソルバーグの塔にいるスリスの職人マラカイトは、野外の番人を評価する手伝いを頼んだ。まず、侵入者を見つける能力を試したいという。
-5163	The slith artisan Malachite, in Solberg's Tower, asked you to help evaluate the sentinels in the field. She now wants you to evaluate their ability to launch a coordinated attack against intruders.	次は、侵入者に対して連携攻撃を仕掛ける能力を評価してほしいという。
-5164	You met a good-natured farmer named Goodman Toss in the northwest quadrant. He is concerned that there is a chitrach infestation in the tunnels under his farm. Its destruction would be pleasing to him.	北西の区画で、人のよい農夫グッドマン・トスに会った。彼は、農場の下のトンネルにチトラッチが大量発生していることを心配している。それを駆除すれば、彼は喜ぶだろう。
+5163	The slith artisan Malachite, in Solberg's Tower, asked you to help evaluate the sentinels in the field. She now wants you to evaluate their ability to launch a coordinated attack against intruders.	ソルバーグの塔にいるスリスの職人マラカイトは、野外の番人を評価する手伝いを頼んだ。今度は、侵入者に対して連携攻撃を仕掛ける能力を評価してほしいという。
+5164	You met a good-natured farmer named Goodman Toss in the northwest quadrant. He is concerned that there is a chitrach infestation in the tunnels under his farm. Its destruction would be pleasing to him.	北西の区画で、人のよい農夫の主人トスに会った。彼は、農場の下のトンネルにチトラッチが大量発生していることを心配している。それを駆除すれば、彼は喜ぶだろう。
 5165	Captain Dixon lives in the southeast quadrant of Tranquility. To prove yourself worthy of receiving his training, you have to do some idiotic scutwork. Kill the out-of-control monster in the southeast cell.	ディクソン隊長は、トランキリティの南東区画に住んでいる。彼の訓練を受けるに値することを証明するため、ばかげた雑用をこなさなければならない。南東の独房にいる、制御を失った怪物を倒せ。
 5166	Teacher Alcander told you of a wizard named Shafrir who lives in the Azure Gallery. This wizard has continuously worked against the interests of the Anama. With regret, Alcander asked you to eliminate him.	導師アルカンダーは、紺碧の回廊に住む魔術師シャフリルのことを話した。この魔術師は、アナマの利益に絶えず反してきた。苦い思いを抱きながら、アルカンダーは彼の排除を頼んだ。
 5167	Teacher Alcander told you that there is a dragon deep in the Northern Frontier. The beast's name is Melanchion. This creature has offered a recipe to the Anama, in return for an unnamed service. Recover the recipe for the good of the faith.	導師アルカンダーは、北部の辺境の奥深くにドラゴンがいると教えた。その獣の名はメランキオンだ。この生き物は、ある明かされない務めと引き換えに、アナマへ製法を提供した。信仰のため、その製法を取り戻せ。
@@ -1103,7 +1103,7 @@ id	english	japanese
 5169	Brendan is the alchemist of Ahonaria. To make a new sort of potion, he needs a healthy supply of high-quality chitrach husks. The sort of husks that can only be found by trudging into the depths of the chitrach nest to the south. He needs six of them.	ブレンダンはアホナリアの錬金術師だ。新しい種類の薬を作るため、上質なチトラッチの殻が十分な量必要になっている。その殻は、南にあるチトラッチの巣の奥深くへ苦労して踏み込まなければ手に入らない。彼は六つ必要としている。
 5170	You met several miners in a cave just beyond the Howling Depths. They think that their tunnels are infested with monsters, and they asked for your help to kill them.	咆哮の深層のすぐ先の洞窟で、数人の鉱夫に会った。彼らは坑道に怪物がはびこっていると考え、倒す手伝いを頼んできた。
 5171	Commander Glavine is an Avernite soldier in Highground. He told you about a tribe of rogue giants that lives just across the river to the south. He will pay a bounty if you kill their leader, a giant named Farflinger.	グラヴィン司令官はハイグラウンドにいるアヴァーナムの兵士だ。彼は、南の川の向こう岸に住む、ならず者の巨人の部族について教えた。その指導者である、遠投兵という名の巨人を倒せば、報酬を払うという。
-5172	Commander Glavine is an Avernite soldier in Highground. He told you that the town of Muck has a cache of crystals south of where the river flows into a pit. It has been taken over by giants.	グラヴィン司令官は、マックの町には川が穴へ流れ込む場所の南に水晶の隠し倉庫があると教えた。そこは今、巨人に占拠されている。
+5172	Commander Glavine is an Avernite soldier in Highground. He told you that the town of Muck has a cache of crystals south of where the river flows into a pit. It has been taken over by giants.	グラヴィン司令官はハイグラウンドにいるアヴァーナムの兵士だ。彼は、マックの町には川が穴へ流れ込む場所の南に水晶の隠し倉庫があると教えた。そこは今、巨人に占拠されている。
 5173	Priestess Bela is a worshipper of War in the tunnels under Highground. She told you that there are monster-worshipping cultists in the Azure Gallery. They are raising nasty beasts, and this does nobody any good.	ハイグラウンドの地下の通路にいる女司祭ベラは、戦の神を信仰している。彼女は、紺碧の回廊には怪物を崇拝する教団員がいると教えた。彼らは厄介な獣を育てており、それは誰のためにもならない。
 5174	Koramorr is a nephil of the Fang Clan in Highground. He said that a group of his clan brothers are looking for a bounty hunter. They are in the Barren Honeycomb, a network of tunnels to the west.	コラモールはハイグラウンドにいる牙の一族のネフィルだ。彼は、同族の仲間たちが懸賞金稼ぎを探していると言った。彼らは西にある、トンネル網の不毛の蜂の巣洞窟にいる。
 5175	You met a wizard from the surface named Incantor Temple. He lives in Highground. He said that his portal, in the cavern below his dome, is infested by a particularly nasty shade. He will reward you if you can kill it.	地上から来た、詠唱者テンプルという名の魔術師に会った。彼はハイグラウンドに住んでいる。彼によれば、ドームの下の洞窟にある彼の転移門には、特に厄介な亡霊が巣くっているという。亡霊を倒せば報酬を与えるという。
@@ -1176,14 +1176,14 @@ id	english	japanese
 5269	The dragon Melanchion demands that all who settle on one of his islands must pay tribute or die. A pack of gremlins lives in the tunnels to the south. These beasts of chaos can be tolerated, but only if they give something to make up for their oddness.	ドラゴンのメランキオンは、彼の島に住み着く者は貢ぎ物を納めなければ死ぬと要求している。南のトンネルにはグレムリンの群れが住んでいる。この混沌の獣は、その奇妙さを補うものを差し出す場合に限り、大目に見られる。
 5270	The dragon Melanchion demands that all who settle on one of his islands must pay tribute or die. An eyebeast lives in caves to the northeast. It is called Thalon. This creature's insolence must be punished. It pays, or it dies.	ドラゴンのメランキオンは、彼の島のどれかに住み着く者はみな貢ぎ物を納めなければ死ぬと要求している。北東の洞窟に眼獣が住んでいる。タロンという名だ。その不遜な態度は罰せられねばならない。支払うか、死ぬかだ。
 5271	Melanchion is pleased by your work earning tribute for him. He wishes to give you a special reward.	メランキオンは、あなたたちが彼のために貢ぎ物を集めた働きに満足している。特別な報酬を与えたいという。
-5340	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5341	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5342	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5343	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5344	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5345	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5346	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
-5347	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	ニューハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5340	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5341	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5342	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5343	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5344	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5345	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5346	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
+5347	Lark, a mage in New Harston, has a remarkable collection of recipes. She can make brews that will dramatically improve your skills. However, to craft them, she will need special ingredients.	新ハーストンの魔術師ラークは、見事な製法の数々を所有している。彼女は技量を劇的に高める薬を調合できる。だが、調合には特別な材料が必要だ。
 5402	Do what is necessary, within reason, to get the papers. Try to do this without getting any of the Avernites angry at you.	通行書類を手に入れるため、常識の範囲で必要なことをせよ。アヴァーナム人の誰をも怒らせないように努めろ。
 5404	The pylon is near the stairs up to the level where you met the general.	転送柱は、将軍に会った階へ上る階段の近くにある。
 5406	When you have information, use the pylons to return to the teleportation nexus and speak with Sergeant Cienna.	情報を得たら、転送柱を使って転移の中継点へ戻り、軍曹シエナと話せ。
@@ -1208,7 +1208,7 @@ id	english	japanese
 5458	You need to damage the sentinel in a variety of ways in a short period of time. Tiacoura didn't mention whether the sentinel would be attacking you, but that seems unlikely.	短い時間のうちに、番人をさまざまな方法で傷つけなければならない。ティアクラは、番人があなたたちを攻撃するかどうかには触れなかったが、その可能性は低そうだ。
 5459	Experimental magic can be dangerous, but she has assured you that the blessing spell is completely safe.	実験的な魔法は危険なこともあるが、彼女は祝福の呪文が完全に安全だと保証した。
 5461	The ruins of his home are in the southwest quadrant. He would like you to investigate and prove that he is telling the truth.	彼の家の廃墟は南西の区画にある。彼が真実を語っていることを、調べて証明してほしいという。
-5462	There are three crystal pylons in the northeast quadrant, one to the northwest, one in the center, and one to the southeast. Touch each of them, in that order, without the sentinels detecting you. If they do detect you, they will attack, so be ready.	北東の区画に水晶の転送柱が三つあり、ほかに北西、中央、南東に一つずつある。番人に気づかれないように、この順番で一つずつ触れろ。もし気づかれたら、番人は攻撃してくる。だから備えておけ。
+5462	There are three crystal pylons in the northeast quadrant, one to the northwest, one in the center, and one to the southeast. Touch each of them, in that order, without the sentinels detecting you. If they do detect you, they will attack, so be ready.	北東の区画に水晶の転送柱が三つある。北西に一つ、中央に一つ、南東に一つだ。番人に気づかれないように、この順番で一つずつ触れろ。もし気づかれたら、番人は攻撃してくる。だから備えておけ。
 5463	Go to the sentinel in the middle of the southeast quadrant and give it a signal. The sentinels will hunt you. Defend yourself against them for a short time.	南東の区画の中央にいる番人のもとへ行き、合図を送れ。番人たちがあなたたちを追ってくる。しばらくの間、それらから身を守れ。
 5472	He will pay a bounty if you can kill the giants and let him know that the cache is unguarded before the people of Muck find out.	マックの人々に知られる前に、巨人たちを倒して、隠し倉庫が無防備だと彼に知らせれば、彼は懸賞金を払う。
 5473	If you can kill enough of them, she will teach you some of the secrets of her faith.	それらを十分に倒せば、彼女は信仰の秘密のいくつかを教えてくれる。
@@ -1221,7 +1221,7 @@ id	english	japanese
 5524	It is addressed to, _Gladwell the Wizard. Northern Isles. Urgent!_	宛名は「グラッドウェル魔術師。北方諸島。至急！」となっている。
 5525	It might be worth delivering it, should you find out where Harkin's Landing is.	ハーキンの船着き場の場所が分かったら、届ける価値があるかもしれない。
 5526	The killer of twenty of the creatures in his lair should report to the mayor for the reward.	巣にいる怪物を二十体倒した者は、報酬を受け取るため町長に報告すること。
-5527	The adventurer who recovers the satchel and returns it will be well rewarded.	革袋を取り戻して届けた冒険者には、十分な報酬が与えられる。
+5527	The adventurer who recovers the satchel and returns it will be well rewarded.	鞄を取り戻して届けた冒険者には、十分な報酬が与えられる。
 5528	Said adventurer will also receive two complimentary steaks of the highest quality.	その冒険者には、さらに最上級のステーキが二枚、無料で与えられる。
 5530	A view of the rapids from the elevations of the northern and southern islands flanking the approach would be adequate.	接近路の両脇にある北と南の島の高台から急流を見下ろせれば十分だ。
 5531	Upon its destruction, a bounty can be collected from Schwarz, the dockmaster at the city docks.	それを倒せば、街の波止場の港湾管理人シュヴァルツから懸賞金を受け取れる。
@@ -1310,7 +1310,7 @@ id	english	japanese
 5800	Your dreams of being kept in the capital or sent to one of the more prestigious cities of the Empire do not last long. You are being returned to Avernum.	首都に留め置かれるか、帝国のより格式高い都市へ送られるという夢は、長くは続かない。あなたはアヴァーナムへ戻されることになる。
 5801	It isn't hard to figure out why. You have far more experience dealing with the Avernites than most soldiers. Also, you suspect, Emperor Redmark doesn't want to keep around any reminders that he didn't hunt down Dorikas himself.	理由を推測するのは難しくない。あなたは多くの兵士より、アヴァーナム人の扱いに慣れている。それに、レッドマーク皇帝は、自分がドリカスを自ら討たなかったことを思い出させる者を、身近に置きたくないのだろう。
 5802	Also, you are one of the Anama. While the Emperor is loyal enough to not punish you excessively for this eccentricity, he wants to keep you at a safe distance from anything important.	さらに、あなたはアナマの一員でもある。皇帝はこの風変わりさを過度に罰するほど狭量ではないが、重要なことからは遠ざけておきたいのだ。
-5803	Also, you are still under the geas of the wizard Gladwell. The wizards of the Empire have not actually detected it, but they are suspicious. They can tell that something isn't entirely right about you.	さらに、あなたはまだ魔術師グラッドウェルの呪縛の下にある。帝国の魔術師たちは実際にはそれを感知していないが、疑念を抱いている。あなたに何か完全には正しくないところがあると、感じ取っているのだ。
+5803	Also, you are still under the geas of the wizard Gladwell. The wizards of the Empire have not actually detected it, but they are suspicious. They can tell that something isn't entirely right about you.	さらに、あなたはまだ魔術師グラッドウェルのギアスの下にある。帝国の魔術師たちは実際にはそれを感知していないが、疑念を抱いている。あなたに何か完全には正しくないところがあると、感じ取っているのだ。
 5804	Also, you briefly assaulted the western wing of Blackchasm Outpost. You claim that Dorikas used magic to cloud your mind. They accept this explanation, but it does not lead them to trust you.	さらに、あなたは黒の大裂け目の前哨地の西棟を一時的に攻撃した。あなたは、ドリカスが魔法であなたの心を曇らせたのだと主張している。彼らはその説明を受け入れたが、それであなたを信頼するには至らない。
 5805	You protest as much as you safely can, volunteering for any other post you can think of. You don't succeed. In the end, your knowledge of the underworld dooms you to return there. It is your duty to the Empire.	あなたは、身の安全を損なわない範囲で精いっぱい抗議し、思いつく限りのほかの任務に志願する。だが成功しない。結局、地底世界の知識ゆえに、あなたはそこへ戻る運命にある。それが帝国への義務だ。
 5806	You are given command of Blackchasm Outpost. It could be worse. You have influence. You meet new people. You spend some time as a tourist and eventually develop an appreciation of the beauty of the caves.	あなたは黒の大裂け目の前哨地の指揮を任される。悪くはない。影響力を得て、新たな人々と出会う。しばらくは観光客のように過ごし、やがて洞窟の美しさを味わうようになる。
@@ -1325,7 +1325,7 @@ id	english	japanese
 5816	There is only one thing you didn't plan on. Once, you thought that you might fight Avernites. But as the years pass and your hair gets thin and your skin grows pale and you get used to mushroom ale and lizard steaks, you can't hide from the truth. 	ただ一つ、計画になかったことがある。かつてはアヴァーナム人と戦うかもしれないと考えていた。だが年月が過ぎ、髪は薄くなり、肌は青白くなり、キノコの酒やトカゲのステーキに慣れてしまうと、真実から目を背けられなくなる。 
 5817	Your life is tied to the Avernites. You see one every time you look into the mirror.	あなたの人生はアヴァーナム人と結びついている。鏡をのぞくたびに、そのひとりが映っている。
 5818	The End.	終わり。
-5820	You are given command of the Abyss Outpost (which was once Dorikas's fortress). It is cold and isolated, but at least the remote location keeps you from being too useful to the geas that still lurks within you, altering your actions.	あなたは深淵の前哨地（かつてはドリカスの要塞）の指揮を任される。寒く孤立した場所だが、少なくとも遠く離れているため、あなたの内に潜み行動を歪める呪縛に、あまり利用されずに済む。
+5820	You are given command of the Abyss Outpost (which was once Dorikas's fortress). It is cold and isolated, but at least the remote location keeps you from being too useful to the geas that still lurks within you, altering your actions.	あなたは深淵の前哨地（かつてはドリカスの要塞）の指揮を任される。寒く孤立した場所だが、少なくとも遠く離れているため、あなたの内に潜み行動を歪めるギアスに、あまり利用されずに済む。
 5830	You emerge from General Redmark's fortress, battered, bloody, and victorious. 	レッドマーク将軍の要塞から、傷つき血にまみれながらも勝利を収めて出てくる。 
 5831	You keep expecting someone else to attack you. You wait for Blackchasm Outpost to spit out another band of soldiers or reveal another trap. Nothing happens. You start to suspect that the general has truly been beaten.	まだ誰かに襲われるのではと身構え続ける。黒の大裂け目の前哨地が、新たな兵の一団を吐き出すか、別の罠を見せるのを待つ。何も起こらない。将軍が本当に打ち負かされたのだと、思い始める。
 5832	You walk out of the general's inner chambers and stop. There are warriors out there. A dozen of them, some with swords and others with wands. All of their faces are concealed by black cloaks.	将軍の奥の間から出て、足を止める。向こうに戦士たちがいる。十二人ほどで、剣を持つ者もいればワンドを持つ者もいる。全員の顔は黒い外套で隠されている。
@@ -1352,7 +1352,7 @@ id	english	japanese
 5868	Your dreams of being kept in the capital or sent to one of the more prestigious cities of the Empire do not last long. You are being returned to Avernum.	首都に留め置かれるか、帝国のより格式高い都市へ送られるという夢は、長くは続かない。あなたはアヴァーナムへ戻されることになる。
 5869	It isn't hard to figure out why. You have far more experience dealing with the Avernites than most soldiers. Also, you suspect, Dorikas doesn't want to keep around any reminders that he didn't fight General Redmark personally.	理由を推測するのは難しくない。あなたは多くの兵士より、アヴァーナム人の扱いに慣れている。それに、ドリカスは自分がレッドマーク将軍と直接戦わなかったことを思い出させる者を、身近に置きたくないのだろう。
 5870	Also, you are one of the Anama. While the Emperor is loyal enough to not punish you excessively for this eccentricity, he wants to keep you at a safe distance from anything important.	さらに、あなたはアナマの一員でもある。皇帝はこの風変わりさを過度に罰するほど狭量ではないが、重要なことからは遠ざけておきたいのだ。
-5871	Also, you are still under the geas of the wizard Gladwell. The wizards of the Empire have not actually detected it, but they are suspicious. They can tell that something isn't entirely right about you.	さらに、あなたはまだ魔術師グラッドウェルの呪縛の下にある。帝国の魔術師たちは実際にはそれを感知していないが、疑念を抱いている。あなたに何か完全には正しくないところがあると、感じ取っているのだ。
+5871	Also, you are still under the geas of the wizard Gladwell. The wizards of the Empire have not actually detected it, but they are suspicious. They can tell that something isn't entirely right about you.	さらに、あなたはまだ魔術師グラッドウェルのギアスの下にある。帝国の魔術師たちは実際にはそれを感知していないが、疑念を抱いている。あなたに何か完全には正しくないところがあると、感じ取っているのだ。
 5872	You protest as much as you safely can, volunteering for any other post you can think of. You don't succeed. In the end, your knowledge of the underworld dooms you to return there. It is your duty to the Empire.	あなたは、身の安全を損なわない範囲で精いっぱい抗議し、思いつく限りのほかの任務に志願する。だが成功しない。結局、地底世界の知識ゆえに、あなたはそこへ戻る運命にある。それが帝国への義務だ。
 5874	You are given command of Blackchasm Outpost. The Avernites are rightly terrified of the new regime, and they do what they can to keep Emperor Dorikas happy. Thus, the outpost there, run by you.	あなたは黒の大裂け目の前哨地の指揮を任される。アヴァーナム人は新体制を当然恐れており、ドリカス皇帝の機嫌を損ねないよう、できることは何でもする。こうして、その前哨地はあなたの管轄となる。
 5875	You are given command of the Abyss Outpost (which was once Dorikas's fortress). It is cold and isolated, but at least you can sometimes leave to visit your fellow Anama. Your newfound faith is a great solace to you in this remote place.	あなたは深淵の前哨地（かつてはドリカスの要塞）の指揮を任される。寒く孤立した場所だが、少なくとも時には同じアナマの仲間を訪ねに出られる。この遠隔地では、新たに得た信仰があなたの大きな慰めとなる。

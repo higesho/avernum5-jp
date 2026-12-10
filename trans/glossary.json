@@ -304,7 +304,7 @@
 },
 {
 "en": "Dirty Dan",
-"ja": "汚れ者のダン",
+"ja": "ダーティ・ダン",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -608,7 +608,7 @@
 },
 {
 "en": "Dirty Darius",
-"ja": "汚いダリウス",
+"ja": "ダーティ・ダリウス",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -738,7 +738,7 @@
 },
 {
 "en": "Goodman Tati",
-"ja": "グッドマン・タティ",
+"ja": "主人タティ",
 "keep": true,
 "cat": "creature/person/person",
 "max_bytes": 19
@@ -785,7 +785,7 @@
 },
 {
 "en": "Share",
-"ja": "分け前",
+"ja": "株",
 "keep": true,
 "cat": "term in text"
 },
@@ -1606,7 +1606,7 @@
 },
 {
 "en": "Quickghast",
-"ja": "クイックゴースト",
+"ja": "クイックガスト",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -2168,7 +2168,7 @@
 },
 {
 "en": "Goodman Toss",
-"ja": "グッドマン・トス",
+"ja": "主人トス",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -2215,7 +2215,7 @@
 },
 {
 "en": "Harston Arms",
-"ja": "ハーストン武器店",
+"ja": "ハーストン・アームズ亭",
 "keep": true,
 "cat": "shop"
 },
@@ -3492,8 +3492,8 @@
 },
 {
 "en": "Mine",
-"ja": "鉱山",
-"keep": false,
+"ja": "地雷",
+"keep": true,
 "cat": "object",
 "max_bytes": 19
 },
@@ -4592,7 +4592,7 @@
 },
 {
 "en": "Avernite Cook",
-"ja": "アヴァーナム人料理",
+"ja": "アヴァーナム料理人",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -5556,7 +5556,7 @@
 },
 {
 "en": "Chitrach Caller",
-"ja": "チトラッチの呼び声",
+"ja": "チトラッチの呼び手",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -5892,7 +5892,7 @@
 },
 {
 "en": "Crystal Wyrmkin",
-"ja": "水晶の大蛇族",
+"ja": "水晶の竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -6086,7 +6086,7 @@
 },
 {
 "en": "Demonic Sentinel",
-"ja": "悪魔の番人",
+"ja": "デーモンの番人",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -6531,14 +6531,14 @@
 },
 {
 "en": "Farsight Band",
-"ja": "遠視の腕輪",
+"ja": "遠見の腕輪",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
 },
 {
 "en": "Farsight Longbow",
-"ja": "遠視の長弓",
+"ja": "遠見の長弓",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -6899,7 +6899,7 @@
 },
 {
 "en": "Gashlah the Lich",
-"ja": "リッチのガシュラー",
+"ja": "リッチのガシュラ",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7277,7 +7277,7 @@
 },
 {
 "en": "Gorhul's Pet Rat",
-"ja": "ゴーホールのネズミ",
+"ja": "ゴーハルのネズミ",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7763,7 +7763,7 @@
 },
 {
 "en": "Inferno Wyrmkin",
-"ja": "業火の幼竜",
+"ja": "業火の竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -8876,7 +8876,7 @@
 },
 {
 "en": "Plate",
-"ja": "板金鎧",
+"ja": "皿",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -9559,8 +9559,8 @@
 },
 {
 "en": "Scales",
-"ja": "鱗",
-"keep": false,
+"ja": "天秤",
+"keep": true,
 "cat": "item",
 "max_bytes": 25
 },
@@ -10090,7 +10090,7 @@
 },
 {
 "en": "Slithzerikai Horror",
-"ja": "ザリカイの恐怖",
+"ja": "スリスザリカイ恐怖",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -10284,7 +10284,7 @@
 },
 {
 "en": "Spitting Wyrmkin",
-"ja": "唾吐く大蛇族",
+"ja": "唾吐く竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -11899,7 +11899,7 @@
 },
 {
 "en": "Onyx Passage Bracelet",
-"ja": "オニキスの通路の腕輪",
+"ja": "オニキスの通行の腕輪",
 "keep": true,
 "cat": "quest title"
 },
